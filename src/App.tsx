@@ -7,10 +7,7 @@ import { LegalDocuments } from '@/components/legal';
 // Sections (Lazy loaded)
 const Hero = lazy(() => import('@/components/sections').then(m => ({ default: m.Hero })));
 const Problem = lazy(() => import('@/components/sections').then(m => ({ default: m.Problem })));
-const RoiSection = lazy(() => import('@/components/sections').then(m => ({ default: m.RoiSection })));
 const Weapons = lazy(() => import('@/components/sections').then(m => ({ default: m.Weapons })));
-const ValueStack = lazy(() => import('@/components/sections').then(m => ({ default: m.ValueStack })));
-const Testimonials = lazy(() => import('@/components/sections').then(m => ({ default: m.Testimonials })));
 const Profile = lazy(() => import('@/components/sections').then(m => ({ default: m.Profile })));
 const Pricing = lazy(() => import('@/components/sections').then(m => ({ default: m.Pricing })));
 const FAQ = lazy(() => import('@/components/sections').then(m => ({ default: m.FAQ })));
@@ -30,19 +27,10 @@ function App() {
           <Problem />
         </Suspense>
         <Suspense fallback={<div className="h-96" />}>
-          <RoiSection />
-        </Suspense>
-        <Suspense fallback={<div className="h-96" />}>
           <Weapons />
         </Suspense>
         <Suspense fallback={<div className="h-96" />}>
-          <ValueStack />
-        </Suspense>
-        <Suspense fallback={<div className="h-96" />}>
           <Pricing />
-        </Suspense>
-        <Suspense fallback={<div className="h-96" />}>
-          <Testimonials />
         </Suspense>
         <Suspense fallback={<div className="h-96" />}>
           <Profile />
