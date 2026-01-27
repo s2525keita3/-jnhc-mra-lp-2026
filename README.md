@@ -1,20 +1,46 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# 全国訪問看護経営研究協会 LP
 
-# Run and deploy your AI Studio app
+訪問看護ステーション経営者向けの有料会員サービス入会促進ランディングページ
 
-This contains everything you need to run your app locally.
+## 🌐 公開URL
 
-View your app in AI Studio: https://ai.studio/apps/drive/1NV_aQEq78T-YJalXj3ZaYlSN25MntZ8Y
+**https://jnhc-mra-lp-2026.vercel.app/**
 
-## Run Locally
+## 📦 リポジトリ
 
-**Prerequisites:**  Node.js
+https://github.com/s2525keita3/-jnhc-mra-lp-2026
 
+## 🚀 ローカル開発
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+```bash
+# 依存関係のインストール
+npm install
+
+# 開発サーバー起動
+npm run dev
+
+# ビルド
+npm run build
+```
+
+## 📋 サービス概要
+
+| 項目 | 内容 |
+|-----|------|
+| 月額料金 | 5,500円（税込） |
+| 最低契約期間 | 6ヶ月 |
+| サービス内容 | ウェビナー・交流会・メルマガ |
+
+## 🛠 技術スタック
+
+- React 19
+- TypeScript
+- Vite
+- Tailwind CSS
+- Lucide React
+- Stripe（決済）
+- Vercel（ホスティング）
+
+## 📄 ドキュメント
+
+詳細な要件定義は `REQUIREMENTS.md` を参照してください。

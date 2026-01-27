@@ -1,5 +1,12 @@
 # 要件定義書：全国訪問看護経営研究協会 LP
 
+## 公開URL
+
+- **本番サイト**: https://jnhc-mra-lp-2026.vercel.app/
+- **GitHub**: https://github.com/s2525keita3/-jnhc-mra-lp-2026
+
+---
+
 ## 1. プロジェクト概要
 
 ### 1.1 目的
