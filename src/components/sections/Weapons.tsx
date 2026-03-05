@@ -1,7 +1,7 @@
-import { Video, Users, Mail } from 'lucide-react';
+import { Video, FileText, Users } from 'lucide-react';
 import { programData } from '@/content';
 
-const icons = { 1: Video, 2: Users, 3: Mail };
+const icons = { 1: Video, 2: FileText, 3: Users };
 
 export const Weapons = () => {
   const weapons = programData.weapons;

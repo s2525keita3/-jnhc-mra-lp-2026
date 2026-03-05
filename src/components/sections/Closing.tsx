@@ -1,9 +1,9 @@
-import { CheckCircle, Users, Heart, Bell } from 'lucide-react';
+import { CheckCircle, Users, Heart, FileText } from 'lucide-react';
 import { closingData } from '@/content';
 import { RichCtaButton } from '@/components/ui/RichCtaButton';
 import { STRIPE_CHECKOUT_URL } from '@/shared/constants';
 
-const icons = { Users, Heart, Bell };
+const icons = { Users, Heart, FileText };
 
 export const Closing = () => {
   return (

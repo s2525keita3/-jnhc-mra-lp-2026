@@ -8,8 +8,8 @@ export const heroData = {
   },
   stats: [
     { value: "5,500", unit: "円/月", label: "税込", highlight: true },
-    { value: "月1回", unit: "", label: "実践型ウェビナー" },
-    { value: "不定期", unit: "", label: "オフライン交流会" },
-    { value: "月1-2回", unit: "", label: "メルマガ配信" }
+    { value: "月2回", unit: "", label: "実践型ウェビナー" },
+    { value: "不定期", unit: "", label: "PDF資料配布" },
+    { value: "全国", unit: "", label: "の仲間とつながる" }
   ]
 };
