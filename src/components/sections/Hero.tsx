@@ -71,8 +71,8 @@ export const Hero = () => {
         <div className="hidden md:block relative animate-fade-up" style={{ animationDelay: '0.2s' }}>
           <div className="absolute -inset-4 bg-baum-400 rounded-2xl blur-xl opacity-20"></div>
           <img 
-            src="https://images.unsplash.com/photo-1551836022-d5d88e9218df?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" 
-            alt="Dashboard and Team" 
+            src="/hero-image.png" 
+            alt="経営者同士のミーティング" 
             className="relative rounded-2xl shadow-lg border-4 border-white object-cover h-96 w-full"
             loading="eager"
             fetchPriority="high"
